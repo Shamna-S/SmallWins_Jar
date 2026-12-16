@@ -1,0 +1,560 @@
+{
+  "app": "SmallWins",
+  "version": 1,
+  "exportedAt": "2026-12-16T12:00:00.000Z",
+  "count": 69,
+  "entries": [
+    {
+      "id": "demo-001",
+      "text": "For old friends who pick up right where we left off.",
+      "category": "gratitude",
+      "date": "2025-12-22",
+      "createdAt": "2025-12-22T16:47:00.000Z",
+      "updatedAt": "2025-12-22T16:47:00.000Z"
+    },
+    {
+      "id": "demo-002",
+      "text": "Warm socks straight out of the dryer.",
+      "category": "happy",
+      "date": "2025-12-25",
+      "createdAt": "2025-12-25T20:36:00.000Z",
+      "updatedAt": "2025-12-25T20:36:00.000Z"
+    },
+    {
+      "id": "demo-003",
+      "text": "Drank enough water today.",
+      "category": "win",
+      "date": "2025-12-26",
+      "createdAt": "2025-12-26T18:32:00.000Z",
+      "updatedAt": "2025-12-26T18:32:00.000Z"
+    },
+    {
+      "id": "demo-004",
+      "text": "Said no to something I didn't have energy for.",
+      "category": "win",
+      "date": "2025-12-28",
+      "createdAt": "2025-12-28T15:41:00.000Z",
+      "updatedAt": "2025-12-28T15:41:00.000Z"
+    },
+    {
+      "id": "demo-005",
+      "text": "For the little park near my flat.",
+      "category": "gratitude",
+      "date": "2026-01-01",
+      "createdAt": "2026-01-01T15:47:00.000Z",
+      "updatedAt": "2026-01-01T15:47:00.000Z"
+    },
+    {
+      "id": "demo-006",
+      "text": "Laughed so hard at dinner I cried a little.",
+      "category": "happy",
+      "date": "2026-01-02",
+      "createdAt": "2026-01-02T15:48:00.000Z",
+      "updatedAt": "2026-01-02T15:48:00.000Z"
+    },
+    {
+      "id": "demo-007",
+      "text": "First snow of the year; we stayed out until our noses were pink.",
+      "category": "memory",
+      "date": "2026-01-04",
+      "createdAt": "2026-01-04T15:43:00.000Z",
+      "updatedAt": "2026-01-04T15:43:00.000Z"
+    },
+    {
+      "id": "demo-008",
+      "text": "Repotted all the plants.",
+      "category": "win",
+      "date": "2026-01-08",
+      "createdAt": "2026-01-08T10:46:00.000Z",
+      "updatedAt": "2026-01-08T10:46:00.000Z"
+    },
+    {
+      "id": "demo-009",
+      "text": "A warm bowl of soup on a rainy evening.",
+      "category": "gratitude",
+      "date": "2026-01-10",
+      "createdAt": "2026-01-10T17:13:00.000Z",
+      "updatedAt": "2026-01-10T17:13:00.000Z"
+    },
+    {
+      "id": "demo-010",
+      "text": "Found a forgotten chocolate in my bag.",
+      "category": "happy",
+      "date": "2026-01-13",
+      "createdAt": "2026-01-13T19:49:00.000Z",
+      "updatedAt": "2026-01-13T19:49:00.000Z"
+    },
+    {
+      "id": "demo-011",
+      "text": "Cleared out the junk drawer.",
+      "category": "win",
+      "date": "2026-01-15",
+      "createdAt": "2026-01-15T15:50:00.000Z",
+      "updatedAt": "2026-01-15T15:50:00.000Z"
+    },
+    {
+      "id": "demo-012",
+      "text": "My neighbour brought in my parcel.",
+      "category": "gratitude",
+      "date": "2026-01-19",
+      "createdAt": "2026-01-19T10:03:00.000Z",
+      "updatedAt": "2026-01-19T10:03:00.000Z"
+    },
+    {
+      "id": "demo-013",
+      "text": "Made the bed before breakfast.",
+      "category": "win",
+      "date": "2026-02-03",
+      "createdAt": "2026-02-03T12:15:00.000Z",
+      "updatedAt": "2026-02-03T12:15:00.000Z"
+    },
+    {
+      "id": "demo-014",
+      "text": "Graduation day hugs.",
+      "category": "memory",
+      "date": "2026-02-07",
+      "createdAt": "2026-02-07T10:08:00.000Z",
+      "updatedAt": "2026-02-07T10:08:00.000Z"
+    },
+    {
+      "id": "demo-015",
+      "text": "The barista drew a heart on my cup.",
+      "category": "happy",
+      "date": "2026-02-15",
+      "createdAt": "2026-02-15T12:33:00.000Z",
+      "updatedAt": "2026-02-15T12:33:00.000Z"
+    },
+    {
+      "id": "demo-016",
+      "text": "Thankful for a manager who listens.",
+      "category": "gratitude",
+      "date": "2026-02-18",
+      "createdAt": "2026-02-18T16:31:00.000Z",
+      "updatedAt": "2026-02-18T16:31:00.000Z"
+    },
+    {
+      "id": "demo-017",
+      "text": "Fresh bread smell walking past the bakery.",
+      "category": "happy",
+      "date": "2026-02-23",
+      "createdAt": "2026-02-23T11:46:00.000Z",
+      "updatedAt": "2026-02-23T11:46:00.000Z"
+    },
+    {
+      "id": "demo-018",
+      "text": "Grateful for my sister calling just to check in.",
+      "category": "gratitude",
+      "date": "2026-02-24",
+      "createdAt": "2026-02-24T10:52:00.000Z",
+      "updatedAt": "2026-02-24T10:52:00.000Z"
+    },
+    {
+      "id": "demo-019",
+      "text": "My friend lent me her umbrella and walked me to the bus.",
+      "category": "gratitude",
+      "date": "2026-02-26",
+      "createdAt": "2026-02-26T14:48:00.000Z",
+      "updatedAt": "2026-02-26T14:48:00.000Z"
+    },
+    {
+      "id": "demo-020",
+      "text": "Called the bank and sorted it out.",
+      "category": "win",
+      "date": "2026-03-02",
+      "createdAt": "2026-03-02T19:15:00.000Z",
+      "updatedAt": "2026-03-02T19:15:00.000Z"
+    },
+    {
+      "id": "demo-021",
+      "text": "Went for a walk even though I didn't feel like it.",
+      "category": "win",
+      "date": "2026-03-06",
+      "createdAt": "2026-03-06T09:53:00.000Z",
+      "updatedAt": "2026-03-06T09:53:00.000Z"
+    },
+    {
+      "id": "demo-022",
+      "text": "Dad's terrible jokes at the wedding.",
+      "category": "memory",
+      "date": "2026-03-10",
+      "createdAt": "2026-03-10T10:44:00.000Z",
+      "updatedAt": "2026-03-10T10:44:00.000Z"
+    },
+    {
+      "id": "demo-023",
+      "text": "The surprise birthday party — I really didn't know!",
+      "category": "memory",
+      "date": "2026-03-18",
+      "createdAt": "2026-03-18T09:00:00.000Z",
+      "updatedAt": "2026-03-18T09:00:00.000Z"
+    },
+    {
+      "id": "demo-024",
+      "text": "Got the window seat on the bus.",
+      "category": "happy",
+      "date": "2026-03-28",
+      "createdAt": "2026-03-28T18:40:00.000Z",
+      "updatedAt": "2026-03-28T18:40:00.000Z"
+    },
+    {
+      "id": "demo-025",
+      "text": "Got through a really hard day. That counts.",
+      "category": "win",
+      "date": "2026-04-06",
+      "createdAt": "2026-04-06T11:34:00.000Z",
+      "updatedAt": "2026-04-06T11:34:00.000Z"
+    },
+    {
+      "id": "demo-026",
+      "text": "Danced while doing the dishes.",
+      "category": "happy",
+      "date": "2026-04-08",
+      "createdAt": "2026-04-08T18:09:00.000Z",
+      "updatedAt": "2026-04-08T18:09:00.000Z"
+    },
+    {
+      "id": "demo-027",
+      "text": "The cat finally sat on my lap.",
+      "category": "happy",
+      "date": "2026-04-10",
+      "createdAt": "2026-04-10T10:43:00.000Z",
+      "updatedAt": "2026-04-10T10:43:00.000Z"
+    },
+    {
+      "id": "demo-028",
+      "text": "Replied to that email I'd been avoiding for two weeks.",
+      "category": "win",
+      "date": "2026-04-12",
+      "createdAt": "2026-04-12T15:12:00.000Z",
+      "updatedAt": "2026-04-12T15:12:00.000Z"
+    },
+    {
+      "id": "demo-029",
+      "text": "Our team won the quiz night by one point.",
+      "category": "happy",
+      "date": "2026-04-18",
+      "createdAt": "2026-04-18T19:28:00.000Z",
+      "updatedAt": "2026-04-18T19:28:00.000Z"
+    },
+    {
+      "id": "demo-030",
+      "text": "Paid all the bills on time.",
+      "category": "win",
+      "date": "2026-04-24",
+      "createdAt": "2026-04-24T09:26:00.000Z",
+      "updatedAt": "2026-04-24T09:26:00.000Z"
+    },
+    {
+      "id": "demo-031",
+      "text": "My partner making tea without me asking.",
+      "category": "gratitude",
+      "date": "2026-04-27",
+      "createdAt": "2026-04-27T10:12:00.000Z",
+      "updatedAt": "2026-04-27T10:12:00.000Z"
+    },
+    {
+      "id": "demo-032",
+      "text": "A colleague covered for me without being asked.",
+      "category": "gratitude",
+      "date": "2026-05-01",
+      "createdAt": "2026-05-01T12:32:00.000Z",
+      "updatedAt": "2026-05-01T12:32:00.000Z"
+    },
+    {
+      "id": "demo-033",
+      "text": "Stargazing at the campsite.",
+      "category": "memory",
+      "date": "2026-05-02",
+      "createdAt": "2026-05-02T19:28:00.000Z",
+      "updatedAt": "2026-05-02T19:28:00.000Z"
+    },
+    {
+      "id": "demo-034",
+      "text": "Finding shells with the kids at low tide.",
+      "category": "memory",
+      "date": "2026-05-10",
+      "createdAt": "2026-05-10T15:25:00.000Z",
+      "updatedAt": "2026-05-10T15:25:00.000Z"
+    },
+    {
+      "id": "demo-035",
+      "text": "Fixed the wobbly chair all by myself.",
+      "category": "win",
+      "date": "2026-05-15",
+      "createdAt": "2026-05-15T11:32:00.000Z",
+      "updatedAt": "2026-05-15T11:32:00.000Z"
+    },
+    {
+      "id": "demo-036",
+      "text": "Visiting the village where I grew up.",
+      "category": "memory",
+      "date": "2026-05-16",
+      "createdAt": "2026-05-16T19:49:00.000Z",
+      "updatedAt": "2026-05-16T19:49:00.000Z"
+    },
+    {
+      "id": "demo-037",
+      "text": "Lantern festival lights on the river.",
+      "category": "memory",
+      "date": "2026-05-18",
+      "createdAt": "2026-05-18T13:18:00.000Z",
+      "updatedAt": "2026-05-18T13:18:00.000Z"
+    },
+    {
+      "id": "demo-038",
+      "text": "Walking home under the cherry blossoms.",
+      "category": "memory",
+      "date": "2026-05-25",
+      "createdAt": "2026-05-25T14:55:00.000Z",
+      "updatedAt": "2026-05-25T14:55:00.000Z"
+    },
+    {
+      "id": "demo-039",
+      "text": "Grandma teaching me how to fold dumplings.",
+      "category": "memory",
+      "date": "2026-05-27",
+      "createdAt": "2026-05-27T19:16:00.000Z",
+      "updatedAt": "2026-05-27T19:16:00.000Z"
+    },
+    {
+      "id": "demo-040",
+      "text": "Grateful my body carried me through today.",
+      "category": "gratitude",
+      "date": "2026-05-30",
+      "createdAt": "2026-05-30T15:12:00.000Z",
+      "updatedAt": "2026-05-30T15:12:00.000Z"
+    },
+    {
+      "id": "demo-041",
+      "text": "Holding my friend's baby for the first time.",
+      "category": "memory",
+      "date": "2026-06-02",
+      "createdAt": "2026-06-02T17:05:00.000Z",
+      "updatedAt": "2026-06-02T17:05:00.000Z"
+    },
+    {
+      "id": "demo-042",
+      "text": "The long chat on the train home with an old friend.",
+      "category": "memory",
+      "date": "2026-06-05",
+      "createdAt": "2026-06-05T11:05:00.000Z",
+      "updatedAt": "2026-06-05T11:05:00.000Z"
+    },
+    {
+      "id": "demo-043",
+      "text": "Good health for everyone at home this week.",
+      "category": "gratitude",
+      "date": "2026-06-10",
+      "createdAt": "2026-06-10T10:58:00.000Z",
+      "updatedAt": "2026-06-10T10:58:00.000Z"
+    },
+    {
+      "id": "demo-044",
+      "text": "Learned to make a decent omelette.",
+      "category": "win",
+      "date": "2026-06-16",
+      "createdAt": "2026-06-16T17:19:00.000Z",
+      "updatedAt": "2026-06-16T17:19:00.000Z"
+    },
+    {
+      "id": "demo-045",
+      "text": "Our very first game night.",
+      "category": "memory",
+      "date": "2026-06-18",
+      "createdAt": "2026-06-18T16:57:00.000Z",
+      "updatedAt": "2026-06-18T16:57:00.000Z"
+    },
+    {
+      "id": "demo-046",
+      "text": "Cooked a proper dinner instead of ordering in.",
+      "category": "win",
+      "date": "2026-06-20",
+      "createdAt": "2026-06-20T17:11:00.000Z",
+      "updatedAt": "2026-06-20T17:11:00.000Z"
+    },
+    {
+      "id": "demo-047",
+      "text": "Slept a full eight hours.",
+      "category": "happy",
+      "date": "2026-06-22",
+      "createdAt": "2026-06-22T17:15:00.000Z",
+      "updatedAt": "2026-06-22T17:15:00.000Z"
+    },
+    {
+      "id": "demo-048",
+      "text": "Road trip singalong with the windows down.",
+      "category": "memory",
+      "date": "2026-06-25",
+      "createdAt": "2026-06-25T14:19:00.000Z",
+      "updatedAt": "2026-06-25T14:19:00.000Z"
+    },
+    {
+      "id": "demo-049",
+      "text": "Ran 3 km without stopping.",
+      "category": "win",
+      "date": "2026-07-06",
+      "createdAt": "2026-07-06T10:27:00.000Z",
+      "updatedAt": "2026-07-06T10:27:00.000Z"
+    },
+    {
+      "id": "demo-050",
+      "text": "Sunlight through the kitchen window at just the right angle.",
+      "category": "happy",
+      "date": "2026-07-09",
+      "createdAt": "2026-07-09T11:27:00.000Z",
+      "updatedAt": "2026-07-09T11:27:00.000Z"
+    },
+    {
+      "id": "demo-051",
+      "text": "For the teacher who believed in me years ago.",
+      "category": "gratitude",
+      "date": "2026-07-11",
+      "createdAt": "2026-07-11T10:44:00.000Z",
+      "updatedAt": "2026-07-11T10:44:00.000Z"
+    },
+    {
+      "id": "demo-052",
+      "text": "Building a blanket fort with my nephew.",
+      "category": "memory",
+      "date": "2026-07-22",
+      "createdAt": "2026-07-22T14:50:00.000Z",
+      "updatedAt": "2026-07-22T14:50:00.000Z"
+    },
+    {
+      "id": "demo-053",
+      "text": "Finally booked the dentist appointment.",
+      "category": "win",
+      "date": "2026-07-24",
+      "createdAt": "2026-07-24T13:31:00.000Z",
+      "updatedAt": "2026-07-24T13:31:00.000Z"
+    },
+    {
+      "id": "demo-054",
+      "text": "Having a cosy home to come back to.",
+      "category": "gratitude",
+      "date": "2026-07-25",
+      "createdAt": "2026-07-25T17:10:00.000Z",
+      "updatedAt": "2026-07-25T17:10:00.000Z"
+    },
+    {
+      "id": "demo-055",
+      "text": "Someone held the door with a smile.",
+      "category": "gratitude",
+      "date": "2026-07-27",
+      "createdAt": "2026-07-27T20:48:00.000Z",
+      "updatedAt": "2026-07-27T20:48:00.000Z"
+    },
+    {
+      "id": "demo-056",
+      "text": "A stranger's dog came over for head scratches.",
+      "category": "happy",
+      "date": "2026-07-31",
+      "createdAt": "2026-07-31T11:45:00.000Z",
+      "updatedAt": "2026-07-31T11:45:00.000Z"
+    },
+    {
+      "id": "demo-057",
+      "text": "Submitted the report a day early.",
+      "category": "win",
+      "date": "2026-08-04",
+      "createdAt": "2026-08-04T17:48:00.000Z",
+      "updatedAt": "2026-08-04T17:48:00.000Z"
+    },
+    {
+      "id": "demo-058",
+      "text": "Grateful for second chances.",
+      "category": "gratitude",
+      "date": "2026-08-12",
+      "createdAt": "2026-08-12T09:23:00.000Z",
+      "updatedAt": "2026-08-12T09:23:00.000Z"
+    },
+    {
+      "id": "demo-059",
+      "text": "Kept my phone away during dinner.",
+      "category": "win",
+      "date": "2026-08-19",
+      "createdAt": "2026-08-19T12:30:00.000Z",
+      "updatedAt": "2026-08-19T12:30:00.000Z"
+    },
+    {
+      "id": "demo-060",
+      "text": "Saw a rainbow over the parking lot.",
+      "category": "happy",
+      "date": "2026-08-20",
+      "createdAt": "2026-08-20T18:00:00.000Z",
+      "updatedAt": "2026-08-20T18:00:00.000Z"
+    },
+    {
+      "id": "demo-061",
+      "text": "Picnic by the lake — the ducks stole half our sandwiches.",
+      "category": "memory",
+      "date": "2026-08-27",
+      "createdAt": "2026-08-27T15:10:00.000Z",
+      "updatedAt": "2026-08-27T15:10:00.000Z"
+    },
+    {
+      "id": "demo-062",
+      "text": "Asked for help when I needed it.",
+      "category": "win",
+      "date": "2026-09-14",
+      "createdAt": "2026-09-14T11:30:00.000Z",
+      "updatedAt": "2026-09-14T11:30:00.000Z"
+    },
+    {
+      "id": "demo-063",
+      "text": "Mum's recipes, written in her handwriting.",
+      "category": "gratitude",
+      "date": "2026-09-17",
+      "createdAt": "2026-09-17T20:46:00.000Z",
+      "updatedAt": "2026-09-17T20:46:00.000Z"
+    },
+    {
+      "id": "demo-064",
+      "text": "Beach sunset with my best friend.",
+      "category": "memory",
+      "date": "2026-09-21",
+      "createdAt": "2026-09-21T18:16:00.000Z",
+      "updatedAt": "2026-09-21T18:16:00.000Z"
+    },
+    {
+      "id": "demo-065",
+      "text": "Grateful for the doctor who explained things kindly.",
+      "category": "gratitude",
+      "date": "2026-09-22",
+      "createdAt": "2026-09-22T09:27:00.000Z",
+      "updatedAt": "2026-09-22T09:27:00.000Z"
+    },
+    {
+      "id": "demo-066",
+      "text": "Our first night in the new flat, eating pizza on the floor.",
+      "category": "memory",
+      "date": "2026-09-30",
+      "createdAt": "2026-09-30T18:00:00.000Z",
+      "updatedAt": "2026-09-30T18:00:00.000Z"
+    },
+    {
+      "id": "demo-067",
+      "text": "Finished the book I started in spring.",
+      "category": "win",
+      "date": "2026-10-03",
+      "createdAt": "2026-10-03T14:05:00.000Z",
+      "updatedAt": "2026-10-03T14:05:00.000Z"
+    },
+    {
+      "id": "demo-068",
+      "text": "Wore my comfiest sweater all day.",
+      "category": "happy",
+      "date": "2026-10-07",
+      "createdAt": "2026-10-07T19:58:00.000Z",
+      "updatedAt": "2026-10-07T19:58:00.000Z"
+    },
+    {
+      "id": "demo-069",
+      "text": "A quiet morning with coffee before anyone woke up.",
+      "category": "gratitude",
+      "date": "2026-10-11",
+      "createdAt": "2026-10-11T10:33:00.000Z",
+      "updatedAt": "2026-10-11T10:33:00.000Z"
+    }
+  ]
+}
